@@ -7,7 +7,7 @@ namespace ITI_CodeFirstApp
 {
     
     [Table("Student")]
-    public class Student
+    public class Student      
     {
         [Key]
         public int ID { get; set; }
